@@ -1,0 +1,26 @@
+# NAME: AN_IP
+# AUTHOR: Zeu1s
+# REPO: https://github.com/Zeu1s/ios_rule_script
+# UPDATED: 2026-12-31
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# 抖音+小红书全量域名（2026-12-31 真机抓包整理），统一指向 AN_IP 策略组
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,bytemaimg.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,qishui.com
+DOMAIN-SUFFIX,sjxydc.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,zijieapi.com
